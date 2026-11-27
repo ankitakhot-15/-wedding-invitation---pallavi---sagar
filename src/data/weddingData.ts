@@ -62,7 +62,8 @@ export const WEDDING_CONFIG = {
   heroImage: '/src/assets/images/hero_courtyard_mandap_1795159549614.jpg',
   venueImage: '/src/assets/images/mandap_kolhapur_venue_1795152702669.jpg',
   ganeshImage: '/src/assets/images/ganesh_royal_emblem_1795152701464.jpg',
-  couplePhoto: '/assets/aistudio/WhatsApp_Image_2026-11-23_at_5.55.59_PM_0ef33ce0.jpeg',
+  couplePhoto: '/assets/aistudio/image.png',
+  // couplePhoto: '/assets/aistudio/WhatsApp_Image_2026-11-23_at_5.55.59_PM_0ef33ce0.jpeg',
 } as const;
 
 export const CEREMONY_SCHEDULE: CeremonyEvent[] = [

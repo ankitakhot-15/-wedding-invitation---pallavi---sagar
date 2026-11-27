@@ -2,50 +2,61 @@
 
 @layer base {
   :root {
-    --kumkum: #9A3340;
-    --maroon: #7A2230;
-    --marigold: #D3A03E;
-    --brass: #A98A46;
-    --sandal: #FAF4E6;
-    --card-paper: #FFFCF3;
-    --lotus: #C9456F;
-    --ink: #4A3524;
-    --muted: #8A7355;
-    --night: #190E06;
-    --line: #E9DCC0;
+    --kumkum: #9a3340;
+    --maroon: #7a2230;
+    --marigold: #d3a03e;
+    --brass: #a98a46;
+    --sandal: #faf4e6;
+    --card-paper: #fffcf3;
+    --lotus: #c9456f;
+    --ink: #4a3524;
+    --muted: #8a7355;
+    --night: #190e06;
+    --line: #e9dcc0;
   }
 
   html,
   body {
     max-width: 100%;
     overflow-x: clip;
-    font-family: 'Mukta', sans-serif;
-    background-color: #190E06;
-    color: #4A3524;
+    font-family: "Mukta", sans-serif;
+    background-color: #190e06;
+    color: #4a3524;
   }
 }
 
 .font-display-serif {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: "Cormorant Garamond", Georgia, serif;
 }
 
 .font-editorial-head {
-  font-family: 'Marcellus', Georgia, serif;
+  font-family: "Marcellus", Georgia, serif;
 }
 
 .font-body-mukta {
-  font-family: 'Mukta', sans-serif;
+  font-family: "Mukta", sans-serif;
 }
 
 /* Warm handmade sandalwood cotton-paper surface grain */
 .sandal-paper {
-  background-color: #FAF4E6;
+  background-color: #faf4e6;
   background-image:
     radial-gradient(rgba(169, 138, 70, 0.08) 1px, transparent 0),
     radial-gradient(rgba(122, 34, 48, 0.035) 1px, transparent 0),
-    linear-gradient(180deg, rgba(255, 252, 243, 0.72) 0%, rgba(250, 244, 230, 0.96) 55%, rgba(244, 234, 212, 0.94) 100%);
-  background-size: 26px 26px, 41px 41px, 100% 100%;
-  background-position: 0 0, 13px 17px, 0 0;
+    linear-gradient(
+      180deg,
+      rgba(255, 252, 243, 0.72) 0%,
+      rgba(250, 244, 230, 0.96) 55%,
+      rgba(244, 234, 212, 0.94) 100%
+    );
+  background-size:
+    26px 26px,
+    41px 41px,
+    100% 100%;
+  background-position:
+    0 0,
+    13px 17px,
+    0 0;
 }
 
 /* Traditional Maharashtrian Paithani woven border accent (preserved for DoorEntrance) */
@@ -54,14 +65,14 @@
   width: 100%;
   background: repeating-linear-gradient(
     90deg,
-    #8C1628 0px,
-    #8C1628 18px,
-    #C9973E 18px,
-    #C9973E 24px,
-    #1F4E3D 24px,
-    #1F4E3D 30px,
-    #C9973E 30px,
-    #C9973E 36px
+    #8c1628 0px,
+    #8c1628 18px,
+    #c9973e 18px,
+    #c9973e 24px,
+    #1f4e3d 24px,
+    #1f4e3d 30px,
+    #c9973e 30px,
+    #c9973e 36px
   );
 }
 
@@ -135,7 +146,8 @@
 
 /* Coach swipe hand animation */
 @keyframes coachSwipe {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateX(-18px) rotate(-10deg);
   }
   50% {
@@ -149,7 +161,8 @@
 
 /* Subtle bobbing down chevron */
 @keyframes softBob {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0);
   }
   50% {
