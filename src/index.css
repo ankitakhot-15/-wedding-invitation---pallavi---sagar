@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --kumkum: #9A3340;
+    --maroon: #7A2230;
+    --marigold: #D3A03E;
+    --brass: #A98A46;
+    --sandal: #FAF4E6;
+    --card-paper: #FFFCF3;
+    --lotus: #C9456F;
+    --ink: #4A3524;
+    --muted: #8A7355;
+    --night: #190E06;
+    --line: #E9DCC0;
+  }
+
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+    font-family: 'Mukta', sans-serif;
+    background-color: #190E06;
+    color: #4A3524;
+  }
+}
+
+.font-display-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-editorial-head {
+  font-family: 'Marcellus', Georgia, serif;
+}
+
+.font-body-mukta {
+  font-family: 'Mukta', sans-serif;
+}
+
+/* Warm handmade sandalwood cotton-paper surface grain */
+.sandal-paper {
+  background-color: #FAF4E6;
+  background-image:
+    radial-gradient(rgba(169, 138, 70, 0.08) 1px, transparent 0),
+    radial-gradient(rgba(122, 34, 48, 0.035) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 252, 243, 0.72) 0%, rgba(250, 244, 230, 0.96) 55%, rgba(244, 234, 212, 0.94) 100%);
+  background-size: 26px 26px, 41px 41px, 100% 100%;
+  background-position: 0 0, 13px 17px, 0 0;
+}
+
+/* Traditional Maharashtrian Paithani woven border accent (preserved for DoorEntrance) */
+.paithani-border-strip {
+  height: 6px;
+  width: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    #8C1628 0px,
+    #8C1628 18px,
+    #C9973E 18px,
+    #C9973E 24px,
+    #1F4E3D 24px,
+    #1F4E3D 30px,
+    #C9973E 30px,
+    #C9973E 36px
+  );
+}
+
+/* 3D Door Perspective Container (preserved unchanged for DoorEntrance) */
+.door-stage {
+  perspective: 1600px;
+  perspective-origin: 50% 45%;
+}
+
+.door-panel-left {
+  transform-origin: left center;
+  backface-visibility: hidden;
+  transform-style: preserve-3d;
+}
+
+.door-panel-right {
+  transform-origin: right center;
+  backface-visibility: hidden;
+  transform-style: preserve-3d;
+}
+
+/* Hairline antique gold divider */
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(169, 138, 70, 0.25) 18%,
+    rgba(211, 160, 62, 0.75) 50%,
+    rgba(169, 138, 70, 0.25) 82%,
+    transparent 100%
+  );
+}
+
+/* Double antique-gold hairline framing for heirloom cards */
+.heirloom-frame {
+  position: relative;
+}
+
+.heirloom-frame::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  pointer-events: none;
+  border: 1px solid rgba(169, 138, 70, 0.45);
+  border-radius: 6px;
+}
+
+.heirloom-frame::after {
+  content: "";
+  position: absolute;
+  inset: 17px;
+  pointer-events: none;
+  border: 1px solid rgba(211, 160, 62, 0.26);
+  border-radius: 4px;
+}
+
+/* Butterfly wing flutter animation */
+@keyframes wingFlap {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0.45);
+  }
+}
+
+.butterfly-wings {
+  animation: wingFlap 0.22s ease-in-out infinite alternate;
+}
+
+/* Coach swipe hand animation */
+@keyframes coachSwipe {
+  0%, 100% {
+    transform: translateX(-18px) rotate(-10deg);
+  }
+  50% {
+    transform: translateX(18px) rotate(10deg);
+  }
+}
+
+.animate-coach-swipe {
+  animation: coachSwipe 1.9s ease-in-out infinite;
+}
+
+/* Subtle bobbing down chevron */
+@keyframes softBob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+.animate-soft-bob {
+  animation: softBob 2.1s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

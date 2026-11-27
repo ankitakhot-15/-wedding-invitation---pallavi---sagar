@@ -1,0 +1,6 @@
+{
+  "name": "Wedding Invitation – Pallavi & Sagar",
+  "description": "Wedding invitation for Pallavi & Sagar — Haldi on 30 December 2026 and Wedding Ceremony on Thursday, 31 December 2026 at Patil Hall, Temblaiwadi, Kolhapur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
